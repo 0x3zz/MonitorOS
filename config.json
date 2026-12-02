@@ -1,0 +1,41 @@
+{
+    "LOG_FILE": "security_monitor.log",
+
+    "SCAN_INTERVAL": 5,
+    "SCAN_LIMIT": 15,
+
+    "SILENT_MODE": false,
+    "AUTO_RELOAD_CONFIG": true,
+
+    "AUTO_TERMINATE": false,
+    "TERMINATE_ON": "SEVERE",
+
+    "CPU_THRESHOLD_WARN": 50,
+    "CPU_THRESHOLD_SEVERE": 80,
+    "MEM_THRESHOLD_WARN": 50,
+    "MEM_THRESHOLD_SEVERE": 80,
+
+    "WHITELIST": [
+        "system idle process",
+        "system"
+    ],
+
+    "SUSPICIOUS_NAMES": [
+        "miner",
+        "keylogger",
+        "rat",
+        "hacktool",
+        "backdoor",
+        "botnet"
+    ],
+
+    "SUSPICIOUS_PATHS": [
+        "temp",
+        "appdata\\roaming",
+        "/tmp",
+        "/var/tmp"
+    ],
+
+    "MANUAL_TERMINATE_PIDS": []
+}
+
